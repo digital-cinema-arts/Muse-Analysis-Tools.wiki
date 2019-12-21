@@ -10,12 +10,12 @@ This script wil generate a number of charts from Muse headband EEG CSV data file
 Install instructions:
 
 1) Download the archive file, save in a temp directory
-2) Unzip the file:
+2) Unzip the file:  
 `$ unzip Muse-Analysis-Tools-master.zip`
-3) Change diretory into the Muse-Analysis-Tools-master directory:
+3) Change diretory into the Muse-Analysis-Tools-master directory:  
 `$ cd Muse-Analysis-Tools-master`
-4) Run the setup.py to install the application:
-`$ python3 setup.py install`
+4) Run the setup.py to install the application:  
+`$ python3 setup.py install`  
 
 This application requires **Python version 3** installed on your computer. To check for which version of python you have installed simply bring up a terminal/console and type in "python", the version number is in the prompt when starting. 
 
