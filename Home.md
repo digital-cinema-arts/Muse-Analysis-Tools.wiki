@@ -3,23 +3,19 @@ Welcome to the Muse-Analysis-Tools wiki!
 
 # Muse-Analysis-Tools
  
-# Algorithmic Biofeedback Control System - Chart Tools
-
+### Algorithmic Biofeedback Control System - Chart Tools
 
 This script wil generate a number of charts from Muse headband EEG CSV data files created by the Mind Monitor app.  Future versions of these tools will support Muse DIrect and Muse Lab files.
 
-
 Install instructions:
 
-Install instructions:
-
-Download the archive file, save in a temp directory
-Unzip the file:
-$ unzip Muse-Analysis-Tools-master.zip
-Change diretory into the Muse-Analysis-Tools-master directory:
-$ cd Muse-Analysis-Tools-master
-Run the setup.py to install the application:
-$ python3 setup.py install
+1) Download the archive file, save in a temp directory
+2) Unzip the file:
+`$ unzip Muse-Analysis-Tools-master.zip`
+3) Change diretory into the Muse-Analysis-Tools-master directory:
+`$ cd Muse-Analysis-Tools-master`
+4) Run the setup.py to install the application:
+`$ python3 setup.py install`
 
 This application requires **Python version 3** installed on your computer. To check for which version of python you have installed simply bring up a terminal/console and type in "python", the version number is in the prompt when starting. 
 
