@@ -11,29 +11,17 @@ This script wil generate a number of charts from Muse headband EEG CSV data file
 
 Install instructions:
 
-1) Download the archive file, unzip in a temp directory
-2) Copy the Python script (analyze_mind_monitor_data.py) to a directory that's in your $PATH, for example:  cp analyze_mind_monitor_data.py ~/bin/.  (This makes it easier to execute the script from any locaiton in your filesystem)
-3) This application requires Python version 3 installed on your computer. To check for which version of python you have installed simply bring up a terminal/console and type in "python", the version number is in the prompt when starting. 
+Install instructions:
 
-NOTE: At the moment the setup.py & Python distribution isn't ready yet for this application.  You will have to install the python libraries manually.  For example:
+Download the archive file, save in a temp directory
+Unzip the file:
+$ unzip Muse-Analysis-Tools-master.zip
+Change diretory into the Muse-Analysis-Tools-master directory:
+$ cd Muse-Analysis-Tools-master
+Run the setup.py to install the application:
+$ python3 setup.py install
 
-$ pip3 install scipy
-Requirement already satisfied: scipy in /usr/local/lib/python3.7/site-packages (1.3.1)
-Requirement already satisfied: numpy>=1.13.3 in /usr/local/lib/python3.7/site-packages (from scipy) (1.17.3)
-
-$ pip3 show scipy
-Name: scipy
-Version: 1.3.1
-Summary: SciPy: Scientific Library for Python
-Home-page: https://www.scipy.org
-Author: None
-Author-email: None
-License: BSD
-Location: /usr/local/lib/python3.7/site-packages
-Requires: numpy
-Required-by: scikit-learn
-
-
+This application requires **Python version 3** installed on your computer. To check for which version of python you have installed simply bring up a terminal/console and type in "python", the version number is in the prompt when starting. 
 
 --------------------------------------------------------------------
 
@@ -55,9 +43,15 @@ Notes:
 
 Options: 
 
-analyze_mind_monitor_data.py -h 
+
+~~~
+
+$ analyze_muse_data.py -h 
  
-usage: analyze_mind_monitor_data.py [-h] [-c CSV_FILE] [-v VERBOSE] [-d]
+usage: analyze_muse_data.py [-h] [-c CSV_FILE] [-v VERBOSE] [-d] [-b] [-p]
+                            [-e] [--plot_3D] [-i] [-s STEP_SIZE] [-ps] [-f]
+                            [-lc LOWCUT] [-hc HIGHCUT] [-o FILTER_ORDER]
+                            [-l LOGGING_LEVEL]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -66,9 +60,26 @@ optional arguments:
   -v VERBOSE, --verbose VERBOSE
                         Increase output verbosity
   -d, --display_plots   Display Plots
-  
+  -b, --batch           Batch Mode
+  -p, --power           Plot Power Bands
+  -e, --eeg             Plot EEG Data
+  --plot_3D             3D Display Plots
+  -i, --integrate       Integrate EEG Data
+  -s STEP_SIZE, --step_size STEP_SIZE
+                        Integration Step Size
+  -ps, --power_spectrum
+                        Analyze Spectrum
+  -f, --filter_data     Filter EEG Data
+  -lc LOWCUT, --lowcut LOWCUT
+                        Filter Low Cuttoff Frequency
+  -hc HIGHCUT, --highcut HIGHCUT
+                        Filter High Cuttoff Frequency
+  -o FILTER_ORDER, --filter_order FILTER_ORDER
+                        Filter Order
+  -l LOGGING_LEVEL, --logging_level LOGGING_LEVEL
+                        Logging verbosity: 1 = info, 2 = warning, 2 = debug
 
- 
+  ~~~~
 
 
 
